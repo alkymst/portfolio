@@ -274,10 +274,46 @@ h2 {
   font-size: clamp(1rem, 1.45vw, 1.15rem);
   line-height: 1.65;
 }
-.agency {
+.agency-and-quote {
+  width: min(100%, 62rem);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: start;
   border-top: 1px solid var(--rule);
   padding-top: 1.1rem;
   margin-top: 1.75rem;
+}
+.colleague-quote {
+  background: var(--soft);
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+  border-radius: 4px;
+}
+.colleague-quote blockquote {
+  font: 400 clamp(1.3rem, 2vw, 1.65rem) / 1.35 var(--serif);
+}
+.colleague-quote figcaption {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+.colleague-quote img {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+.colleague-quote small {
+  display: block;
+  color: var(--secondary);
+}
+@media (max-width: 760px) {
+  .agency-and-quote {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 40rem;
+  }
 }
 .agency figcaption strong {
   font: 400 1.65rem/1.2 var(--serif);

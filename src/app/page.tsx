@@ -99,6 +99,8 @@ export default function Home() {
           <Link className="textlink" href="/about">
             More about me →
           </Link>
+        </div>
+        <div className="agency-and-quote">
           <figure className="agency">
             <figcaption>
               <strong>Selected work from my agency years</strong>
@@ -302,6 +304,29 @@ export default function Home() {
                 </li>
               </ul>
             </details>
+          </figure>
+          <figure className="colleague-quote">
+            <blockquote>
+              “Nathan is one of the best bosses I have ever had and we continue
+              to write code together even years later.”
+            </blockquote>
+            <figcaption>
+              <Image
+                src="/photographs/james-darrohn.jpg"
+                width={40}
+                height={40}
+                alt=""
+              />
+              <span>
+                <a
+                  className="textlink"
+                  href="https://www.linkedin.com/in/alkymst/details/recommendations/"
+                >
+                  James Darrohn
+                </a>
+                <small>Former direct report</small>
+              </span>
+            </figcaption>
           </figure>
         </div>
       </section>
