@@ -1,23 +1,17 @@
 import { type Metadata } from 'next'
-
-import { Providers } from '@/app/providers'
+import { Providers } from './providers'
 import { Layout } from '@/components/Layout'
-
 import '@/styles/tailwind.css'
+import '@/styles/portfolio.css'
 
 export const metadata: Metadata = {
   title: {
-    template: '%s - Nathan Smith',
-    default:
-      'Nathan Smith - Fullstack software engineer, founder, and amateur DJ',
+    template: '%s · Nathaniel Ryan Smith',
+    default: 'Nathaniel Ryan Smith · Fractional CTO & advisor',
   },
   description:
-    'I’m Nathan, a software developer and entrepreneur based in Salida, CO. I’m the founder and CTO of Webstacks, We\'re a web design and development agency that transforms websites into products and website operations into scalable revenue generation machines.',
-  alternates: {
-    types: {
-      'application/rss+xml': `${process.env.NEXT_PUBLIC_SITE_URL}/feed.xml`,
-    },
-  },
+    'Hands-on technology leadership for founders and engineering teams. Selected work and writing by Nathaniel Ryan Smith.',
+  alternates: { types: { 'application/rss+xml': '/feed.xml' } },
 }
 
 export default function RootLayout({
@@ -26,12 +20,10 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className="h-full antialiased" suppressHydrationWarning>
-      <body className="flex h-full bg-zinc-50 dark:bg-black">
+    <html lang="en" suppressHydrationWarning>
+      <body>
         <Providers>
-          <div className="flex w-full">
-            <Layout>{children}</Layout>
-          </div>
+          <Layout>{children}</Layout>
         </Providers>
       </body>
     </html>

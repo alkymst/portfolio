@@ -1,0 +1,19 @@
+map $host $robots_header {
+    default "";
+    ~\.up\.railway\.app$ "noindex, nofollow";
+}
+server {
+    listen ${PORT};
+    server_name _;
+    root /usr/share/nginx/html;
+    add_header X-Robots-Tag $robots_header always;
+    rewrite ^(.+)/$ $1 permanent;
+    absolute_redirect off;
+    location / {
+        try_files $uri.html $uri $uri/ =404;
+    }
+    location = /thank-you { return 302 /articles; }
+    location = /contact/thank-you { return 302 /contact; }
+    error_page 404 /404.html;
+    location = /404.html { internal; }
+}

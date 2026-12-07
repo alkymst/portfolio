@@ -1,19 +1,35 @@
-import { Footer } from '@/components/Footer'
-import { Header } from '@/components/Header'
+import Link from 'next/link'
+import { Header } from './Header'
+
+export const bookingUrl = 'https://calendly.com/alkymst/30min'
+
+export function BookCall() {
+  return (
+    <a className="book" href={bookingUrl}>
+      Talk with Nathan <span aria-hidden="true">↗</span>
+    </a>
+  )
+}
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <div className="fixed inset-0 flex justify-center sm:px-8">
-        <div className="flex w-full max-w-7xl lg:px-8">
-          <div className="w-full bg-white ring-1 ring-zinc-100 dark:bg-zinc-900 dark:ring-zinc-300/20" />
-        </div>
-      </div>
-      <div className="relative flex w-full flex-col">
-        <Header />
-        <main className="flex-auto">{children}</main>
-        <Footer />
-      </div>
+      <a className="skip" href="#content">
+        Skip to content
+      </a>
+      <Header />
+      <main id="content">{children}</main>
+      <footer className="site-footer frame">
+        <Link className="signature" href="/">
+          Nathaniel Ryan Smith
+        </Link>
+        <nav aria-label="Footer">
+          <Link href="/contact">Contact</Link>
+          <a href="/NathanielSmithResume.pdf">Résumé</a>
+          <a href="/feed.xml">RSS</a>
+          <a href="https://github.com/alkymst">GitHub</a>
+        </nav>
+      </footer>
     </>
   )
 }
