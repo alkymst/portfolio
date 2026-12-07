@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { BookingRecommendations } from '@/components/BookingRecommendations'
 import { BookingCalendar } from '@/components/BookingCalendar'
 import Link from 'next/link'
 import { BookCall, bookingUrl } from '@/components/Layout'
@@ -346,31 +347,7 @@ export default function Home() {
           </div>
         </header>
         <BookingCalendar bookingUrl={bookingUrl} />
-        <figure className="colleague-quote booking-quote">
-          <blockquote>
-            “I have worked with Nathan and his team on several projects for
-            Access Marketing Company clients. His expertise in web and software
-            development never ceases to impress me, and we&apos;ve served many
-            satisfied clients through our alignment with his firm.”
-          </blockquote>
-          <figcaption>
-            <Image
-              src="/photographs/brandon-larocque.jpg"
-              width={40}
-              height={40}
-              alt=""
-            />
-            <span>
-              <a
-                className="textlink"
-                href="https://www.linkedin.com/in/alkymst/details/recommendations/"
-              >
-                Brandon Larocque
-              </a>
-              <small>Former client</small>
-            </span>
-          </figcaption>
-        </figure>
+        <BookingRecommendations />
       </section>
     </div>
   )
