@@ -3,6 +3,7 @@ import Link from 'next/link'
 const projects = [
   {
     name: 'DDEV & Fruition',
+    roles: ['Principal Engineer at DDEV', 'CTO at Fruition'],
     detail:
       'The hosting platform I helped build, the technology Fruition acquired, and what changed for the team running it.',
     href: '/projects/ddev-fruition',
@@ -49,6 +50,13 @@ export default function Projects() {
         {projects.map((p) => (
           <article key={p.name}>
             <h2>{p.name}</h2>
+            {p.roles && (
+              <ul className="project-roles" aria-label="Project roles">
+                {p.roles.map((role) => (
+                  <li key={role}>{role}</li>
+                ))}
+              </ul>
+            )}
             <p>{p.detail}</p>
             {p.href && (
               <Link className="textlink" href={p.href}>

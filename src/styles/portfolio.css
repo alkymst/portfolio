@@ -490,6 +490,20 @@ time {
 .article-list h2 {
   font-size: clamp(1.7rem, 2.8vw, 2.65rem);
 }
+.project-roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+.project-roles li {
+  background: var(--soft);
+  color: var(--ink);
+  border-radius: 3px;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
 .article-list {
   margin-top: 3rem;
 }
