@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { BookingCalendar } from '@/components/BookingCalendar'
 import Link from 'next/link'
 import { BookCall, bookingUrl } from '@/components/Layout'
 
@@ -312,11 +313,7 @@ export default function Home() {
           </p>
           <BookCall />
         </div>
-        <iframe
-          title="Book a 30-minute call with Nathan Smith"
-          loading="lazy"
-          src={bookingUrl + '?embed_type=Inline&hide_gdpr_banner=1'}
-        />
+        <BookingCalendar bookingUrl={bookingUrl} />
       </section>
     </div>
   )

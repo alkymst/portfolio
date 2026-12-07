@@ -376,7 +376,8 @@ h2 {
   grid-template-columns: 1fr 1.45fr;
 }
 .home-contact iframe {
-  width: 100%;
+  box-sizing: content-box;
+  width: calc(100% - 2px);
   height: 700px;
   border: 1px solid var(--rule);
   border-radius: 5px;
