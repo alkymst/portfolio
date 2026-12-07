@@ -26,25 +26,32 @@ export default function Home() {
             </Link>
           </div>
         </div>
-        <aside className="working">
-          <p className="eyeline working-top">
-            CTO working notes <span>DDEV × Fruition</span>
-          </p>
-          <h2>Bringing DDEV’s hosting platform to Fruition.</h2>
-          <p>
-            At DDEV, I led the team building our hosting platform. As Fruition’s
-            CTO, I helped integrate it into our cloud infrastructure.
-          </p>
-          <div className="case-result">
-            <strong>Over 45%</strong>
-            <span>
-              reduction in the combined cost of infrastructure and the team’s
-              time managing it.
-            </span>
+        <aside className="working" aria-labelledby="working-title">
+          <div className="working-tab eyeline">CTO working notes</div>
+          <div className="working-paper">
+            <p className="working-source eyeline">DDEV × Fruition</p>
+            <h2 id="working-title">What was worth bringing into Fruition?</h2>
+            <dl className="working-notes">
+              <div>
+                <dt className="eyeline">Decision</dt>
+                <dd>
+                  Integrate DDEV’s production hosting platform into Fruition’s
+                  cloud. I led the team that built it at DDEV, then helped bring
+                  it over as Fruition’s CTO.
+                </dd>
+              </div>
+              <div>
+                <dt className="eyeline">Outcome</dt>
+                <dd>
+                  <strong>Over 45% lower operating costs</strong>, counting both
+                  the infrastructure bill and the team’s time managing it.
+                </dd>
+              </div>
+            </dl>
+            <Link className="card-link" href="/projects/ddev-fruition">
+              Read the case study <span aria-hidden="true">↗</span>
+            </Link>
           </div>
-          <Link className="card-link" href="/projects/ddev-fruition">
-            Read the case study <span aria-hidden="true">↗</span>
-          </Link>
         </aside>
       </section>
       <section className="photos" aria-label="Portfolio photo collection">

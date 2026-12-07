@@ -33,14 +33,12 @@ body {
 .mast nav,
 .site-footer nav,
 .actions,
-.card-link,
-.working-top {
+.card-link {
   display: flex;
   align-items: center;
 }
 .mast,
 .site-footer,
-.working-top,
 .card-link {
   justify-content: space-between;
 }
@@ -171,43 +169,55 @@ h2 {
 }
 .working {
   position: relative;
-  overflow: hidden;
-  background: #254c39;
-  color: #faf9eb;
-  padding: clamp(24px, 3.1vw, 48px);
-  border-radius: 5px;
+  isolation: isolate;
+  margin: 0 0.5rem 0.5rem 0;
 }
-.working .working-top {
-  color: #d2dfc7;
-  border-bottom: 1px solid #72907b;
-  padding-bottom: 0.95rem;
-  gap: 0.5rem;
-  flex-wrap: wrap;
+.working::before {
+  content: '';
+  position: absolute;
+  inset: 2rem -0.4rem -0.4rem 0.5rem;
+  transform: rotate(1.4deg);
+  z-index: -1;
+  border: 1px solid var(--rule);
+  background: var(--soft);
+  border-radius: 3px;
 }
-.working-top span {
-  font-weight: 400;
-  padding: 0;
+.working-tab {
+  display: table;
+  background: #2a4636;
+  color: #f1f1da;
+  padding: 0.38rem 1.8rem 0.38rem 1rem;
+  clip-path: polygon(0 0, 88% 0, 100% 100%, 0 100%);
+}
+.working-paper {
+  color: #fafbf0;
+  background: linear-gradient(125deg, #244432, #193627);
+  padding: clamp(1.4rem, 3vw, 2rem);
+  border-radius: 0 4px 4px 4px;
+}
+.working-source {
+  border-bottom: 1px solid #728472;
+  padding-bottom: 0.8rem;
+}
+.working-paper .eyeline {
+  color: #d1dfbb;
 }
 .working h2 {
-  margin: 0.65em 0 0.45em;
-  max-width: 18ch;
+  margin: 1rem 0 1.25rem;
+  font-size: clamp(1.9rem, 3vw, 2.7rem);
+  text-wrap: balance;
 }
-.working > p:not(.eyeline) {
-  color: #e2eadf;
+.working-notes > div + div {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #728472;
 }
-.case-result {
-  margin-top: 1.5rem;
-  display: grid;
-  gap: 0.25rem;
+.working-notes dd {
+  margin: 0.4rem 0 0;
+  line-height: 1.5;
 }
-.case-result strong {
-  font: italic 400 clamp(2.5rem, 4vw, 3.8rem) / 1 var(--serif);
-  letter-spacing: -0.05em;
-  color: #d5e5bd;
-}
-.case-result span {
-  max-width: 40ch;
-  font-size: 0.92rem;
+.working-notes strong {
+  color: #e0edbe;
 }
 .card-link {
   border-top: 1px solid #72907b;
