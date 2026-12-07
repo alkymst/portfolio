@@ -262,11 +262,10 @@ h2 {
   margin: 0 auto 1.4rem;
   text-wrap: balance;
 }
-.home-contact h2 {
-  margin: 0.3em 0;
+.booking-intro h2 {
+  margin-bottom: 0.3em;
 }
-.about-story > p:not(.eyeline),
-.home-contact p:not(.eyeline) {
+.about-story > p:not(.eyeline) {
   color: var(--secondary);
   margin-bottom: 1rem;
 }
@@ -412,7 +411,22 @@ h2 {
   }
 }
 .home-contact {
-  grid-template-columns: 1fr 1.45fr;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  padding-block: clamp(2rem, 4vw, 3.5rem) 1rem;
+}
+.booking-intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+}
+.booking-intro p {
+  color: var(--secondary);
+}
+.booking-intro a {
+  font-size: 0.9rem;
 }
 .home-contact iframe {
   box-sizing: content-box;
@@ -536,7 +550,6 @@ time {
     height: 740px;
   }
   .home-about,
-  .home-contact,
   .hero,
   .bio {
     grid-template-columns: 1fr;

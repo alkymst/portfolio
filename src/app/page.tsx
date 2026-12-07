@@ -331,15 +331,18 @@ export default function Home() {
         </div>
       </section>
       <section className="home-contact" aria-labelledby="contact-heading">
-        <div>
-          <p className="eyeline">Contact</p>
-          <h2 id="contact-heading">What’s on your team’s desk?</h2>
-          <p>
-            Bring a release date, an estimate, or a decision you’re weighing. We
-            can talk it through on a free 30-minute call.
-          </p>
-          <BookCall />
-        </div>
+        <header className="booking-intro">
+          <div>
+            <h2 id="contact-heading">What’s on your team’s desk?</h2>
+            <p>
+              Bring a release date, an estimate, or a decision to a free
+              30-minute call.
+            </p>
+          </div>
+          <a className="textlink" href={bookingUrl}>
+            Open in Calendly ↗
+          </a>
+        </header>
         <BookingCalendar bookingUrl={bookingUrl} />
       </section>
     </div>
