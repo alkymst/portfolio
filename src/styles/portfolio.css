@@ -273,13 +273,9 @@ h2 {
   font-size: clamp(1rem, 1.45vw, 1.15rem);
   line-height: 1.65;
 }
-.agency-and-quote {
-  width: min(100%, 62rem);
+.agency {
+  width: min(100%, 40rem);
   margin-inline: auto;
-  display: grid;
-  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
-  gap: clamp(1.5rem, 4vw, 4rem);
-  align-items: start;
   border-top: 1px solid var(--rule);
   padding-top: 1.1rem;
   margin-top: 1.75rem;
@@ -307,12 +303,6 @@ h2 {
 .colleague-quote small {
   display: block;
   color: var(--secondary);
-}
-@media (max-width: 760px) {
-  .agency-and-quote {
-    grid-template-columns: minmax(0, 1fr);
-    max-width: 40rem;
-  }
 }
 .agency figcaption strong {
   font: 400 1.65rem/1.2 var(--serif);
@@ -459,7 +449,7 @@ h2 {
 @media (max-width: 760px) {
   .home-contact {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: 'intro' 'calendar' 'quote';
+    grid-template-areas: 'intro' 'quote' 'calendar';
     grid-template-rows: auto;
     gap: 1.5rem;
   }

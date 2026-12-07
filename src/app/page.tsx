@@ -101,235 +101,210 @@ export default function Home() {
             More about me →
           </Link>
         </div>
-        <div className="agency-and-quote">
-          <figure className="agency">
-            <figcaption>
-              <strong>Selected work from my agency years</strong>
-            </figcaption>
+        <figure className="agency">
+          <figcaption>
+            <strong>Selected work from my agency years</strong>
+          </figcaption>
+          <ul className="client-logos">
+            <li>
+              <Image
+                src="/agency/capital-one.svg"
+                alt="Capital One"
+                width={130}
+                height={45}
+              />
+            </li>
+            <li>
+              <Image
+                src="/agency/snowflake.svg"
+                alt="Snowflake via Webstacks"
+                width="610"
+                height="139"
+              />
+            </li>
+            <li>
+              <Image
+                src="/agency/skittles.png"
+                alt="Skittles"
+                width={130}
+                height={45}
+              />
+            </li>
+            <li>
+              <Image
+                src="/agency/hubspot.svg"
+                alt="HubSpot via Webstacks"
+                width="339"
+                height="96"
+              />
+            </li>
+            <li>
+              <Image
+                src="/agency/six-flags.svg"
+                alt="Six Flags"
+                width={130}
+                height={45}
+              />
+            </li>
+            <li>
+              <Image
+                src="/agency/calendly.svg"
+                alt="Calendly via Webstacks"
+                width="1581"
+                height="382"
+              />
+            </li>
+          </ul>
+          <p>Snowflake, HubSpot, and Calendly via Webstacks.</p>
+          <details className="more-clients">
+            <summary>
+              <span className="client-preview" aria-hidden="true">
+                <Image
+                  src="/agency/mckinsey.svg"
+                  alt=""
+                  width={130}
+                  height={45}
+                />
+                <Image src="/agency/cbs.svg" alt="" width={130} height={45} />
+                <Image
+                  src="/agency/amtrak.svg"
+                  alt=""
+                  width={130}
+                  height={45}
+                />
+              </span>
+              <span className="client-reveal-label">More client work</span>
+            </summary>
             <ul className="client-logos">
               <li>
                 <Image
-                  src="/agency/capital-one.svg"
-                  alt="Capital One"
+                  src="/agency/mckinsey.svg"
+                  alt="McKinsey &amp; Company"
                   width={130}
                   height={45}
                 />
               </li>
               <li>
-                <Image
-                  src="/agency/snowflake.svg"
-                  alt="Snowflake via Webstacks"
-                  width="610"
-                  height="139"
-                />
-              </li>
-              <li>
-                <Image
-                  src="/agency/skittles.png"
-                  alt="Skittles"
-                  width={130}
-                  height={45}
-                />
-              </li>
-              <li>
-                <Image
-                  src="/agency/hubspot.svg"
-                  alt="HubSpot via Webstacks"
-                  width="339"
-                  height="96"
-                />
-              </li>
-              <li>
-                <Image
-                  src="/agency/six-flags.svg"
-                  alt="Six Flags"
-                  width={130}
-                  height={45}
-                />
-              </li>
-              <li>
-                <Image
-                  src="/agency/calendly.svg"
-                  alt="Calendly via Webstacks"
-                  width="1581"
-                  height="382"
-                />
-              </li>
-            </ul>
-            <p>Snowflake, HubSpot, and Calendly via Webstacks.</p>
-            <details className="more-clients">
-              <summary>
-                <span className="client-preview" aria-hidden="true">
+                <a
+                  href="https://newmedia.com/work/cbs-television/"
+                  aria-label="CBS Television case study at NEWMEDIA"
+                >
                   <Image
-                    src="/agency/mckinsey.svg"
-                    alt=""
+                    src="/agency/cbs.svg"
+                    alt="CBS Television"
                     width={130}
                     height={45}
                   />
-                  <Image src="/agency/cbs.svg" alt="" width={130} height={45} />
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://newmedia.com/work/amtrak/"
+                  aria-label="Amtrak case study at NEWMEDIA"
+                >
                   <Image
                     src="/agency/amtrak.svg"
-                    alt=""
+                    alt="Amtrak"
                     width={130}
                     height={45}
                   />
-                </span>
-                <span className="client-reveal-label">More client work</span>
-              </summary>
-              <ul className="client-logos">
-                <li>
-                  <Image
-                    src="/agency/mckinsey.svg"
-                    alt="McKinsey &amp; Company"
-                    width={130}
-                    height={45}
-                  />
-                </li>
-                <li>
-                  <a
-                    href="https://newmedia.com/work/cbs-television/"
-                    aria-label="CBS Television case study at NEWMEDIA"
-                  >
-                    <Image
-                      src="/agency/cbs.svg"
-                      alt="CBS Television"
-                      width={130}
-                      height={45}
-                    />
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://newmedia.com/work/amtrak/"
-                    aria-label="Amtrak case study at NEWMEDIA"
-                  >
-                    <Image
-                      src="/agency/amtrak.svg"
-                      alt="Amtrak"
-                      width={130}
-                      height={45}
-                    />
-                  </a>
-                </li>
-                <li>
-                  <Image
-                    src="/agency/servicetitan.svg"
-                    alt="ServiceTitan via Webstacks"
-                    width="141"
-                    height="33"
-                  />
-                </li>
-                <li>
-                  <Image
-                    src="/agency/braze.svg"
-                    alt="Braze via Webstacks"
-                    width="74"
-                    height="35"
-                  />
-                </li>
-                <li>
-                  <Image
-                    src="/agency/redis.svg"
-                    alt="Redis via Webstacks"
-                    width="85"
-                    height="27"
-                  />
-                </li>
-                <li>
-                  <Image
-                    src="/agency/retool.svg"
-                    alt="Retool"
-                    width={130}
-                    height={45}
-                  />
-                </li>
-                <li>
-                  <Image
-                    src="/agency/deepgram.svg"
-                    alt="Deepgram via Webstacks"
-                    width="1430"
-                    height="273"
-                  />
-                </li>
-                <li>
-                  <a
-                    href="https://fruition.net/work/e-470"
-                    aria-label="E-470 case study at Fruition"
-                  >
-                    <Image
-                      src="/agency/e470.webp"
-                      alt="E-470"
-                      width={130}
-                      height={45}
-                    />
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://fruition.net/work/native-campervans"
-                    aria-label="Native Campervans case study at Fruition"
-                  >
-                    <Image
-                      src="/agency/native-campervans.png"
-                      alt="Native Campervans"
-                      width={130}
-                      height={45}
-                    />
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://fruition.net/work/alta-convenience"
-                    aria-label="Alta Convenience case study at Fruition"
-                  >
-                    <Image
-                      src="/agency/alta-convenience.png"
-                      alt="Alta Convenience"
-                      width={130}
-                      height={45}
-                    />
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://fruition.net/work/tru-family-dental"
-                    aria-label="Tru Family Dental case study at Fruition"
-                  >
-                    <Image
-                      src="/agency/tru-family-dental.png"
-                      alt="Tru Family Dental"
-                      width={130}
-                      height={45}
-                    />
-                  </a>
-                </li>
-              </ul>
-            </details>
-          </figure>
-          <figure className="colleague-quote">
-            <blockquote>
-              “Nathan is one of the best bosses I have ever had and we continue
-              to write code together even years later.”
-            </blockquote>
-            <figcaption>
-              <Image
-                src="/photographs/james-darrohn.jpg"
-                width={40}
-                height={40}
-                alt=""
-              />
-              <span>
-                <a
-                  className="textlink"
-                  href="https://www.linkedin.com/in/alkymst/details/recommendations/"
-                >
-                  James Darrohn
                 </a>
-                <small>Former direct report</small>
-              </span>
-            </figcaption>
-          </figure>
-        </div>
+              </li>
+              <li>
+                <Image
+                  src="/agency/servicetitan.svg"
+                  alt="ServiceTitan via Webstacks"
+                  width="141"
+                  height="33"
+                />
+              </li>
+              <li>
+                <Image
+                  src="/agency/braze.svg"
+                  alt="Braze via Webstacks"
+                  width="74"
+                  height="35"
+                />
+              </li>
+              <li>
+                <Image
+                  src="/agency/redis.svg"
+                  alt="Redis via Webstacks"
+                  width="85"
+                  height="27"
+                />
+              </li>
+              <li>
+                <Image
+                  src="/agency/retool.svg"
+                  alt="Retool"
+                  width={130}
+                  height={45}
+                />
+              </li>
+              <li>
+                <Image
+                  src="/agency/deepgram.svg"
+                  alt="Deepgram via Webstacks"
+                  width="1430"
+                  height="273"
+                />
+              </li>
+              <li>
+                <a
+                  href="https://fruition.net/work/e-470"
+                  aria-label="E-470 case study at Fruition"
+                >
+                  <Image
+                    src="/agency/e470.webp"
+                    alt="E-470"
+                    width={130}
+                    height={45}
+                  />
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://fruition.net/work/native-campervans"
+                  aria-label="Native Campervans case study at Fruition"
+                >
+                  <Image
+                    src="/agency/native-campervans.png"
+                    alt="Native Campervans"
+                    width={130}
+                    height={45}
+                  />
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://fruition.net/work/alta-convenience"
+                  aria-label="Alta Convenience case study at Fruition"
+                >
+                  <Image
+                    src="/agency/alta-convenience.png"
+                    alt="Alta Convenience"
+                    width={130}
+                    height={45}
+                  />
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://fruition.net/work/tru-family-dental"
+                  aria-label="Tru Family Dental case study at Fruition"
+                >
+                  <Image
+                    src="/agency/tru-family-dental.png"
+                    alt="Tru Family Dental"
+                    width={130}
+                    height={45}
+                  />
+                </a>
+              </li>
+            </ul>
+          </details>
+        </figure>
       </section>
       <section className="home-contact" aria-labelledby="contact-heading">
         <header className="booking-intro">
@@ -346,8 +321,8 @@ export default function Home() {
             </a>
           </div>
         </header>
-        <BookingCalendar bookingUrl={bookingUrl} />
         <BookingRecommendations />
+        <BookingCalendar bookingUrl={bookingUrl} />
       </section>
     </div>
   )
