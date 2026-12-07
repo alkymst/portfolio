@@ -332,18 +332,45 @@ export default function Home() {
       </section>
       <section className="home-contact" aria-labelledby="contact-heading">
         <header className="booking-intro">
-          <div>
-            <h2 id="contact-heading">What’s on your team’s desk?</h2>
-            <p>
-              Bring a release date, an estimate, or a decision to a free
-              30-minute call.
-            </p>
+          <p className="eyeline">Contact</p>
+          <h2 id="contact-heading">What’s on your team’s desk?</h2>
+          <p>
+            Bring a release date, an estimate, or a decision you’re weighing. We
+            can talk it through on a free 30-minute call.
+          </p>
+          <div className="actions">
+            <BookCall />
+            <a className="textlink" href="/NathanielSmithResume.pdf">
+              View my résumé (PDF)
+            </a>
           </div>
-          <a className="textlink" href={bookingUrl}>
-            Open in Calendly ↗
-          </a>
         </header>
         <BookingCalendar bookingUrl={bookingUrl} />
+        <figure className="colleague-quote booking-quote">
+          <blockquote>
+            “I have worked with Nathan and his team on several projects for
+            Access Marketing Company clients. His expertise in web and software
+            development never ceases to impress me, and we&apos;ve served many
+            satisfied clients through our alignment with his firm.”
+          </blockquote>
+          <figcaption>
+            <Image
+              src="/photographs/brandon-larocque.jpg"
+              width={40}
+              height={40}
+              alt=""
+            />
+            <span>
+              <a
+                className="textlink"
+                href="https://www.linkedin.com/in/alkymst/details/recommendations/"
+              >
+                Brandon Larocque
+              </a>
+              <small>Former client</small>
+            </span>
+          </figcaption>
+        </figure>
       </section>
     </div>
   )
