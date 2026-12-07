@@ -1,5 +1,6 @@
 'use client'
 
+import { trackBookingEvent } from '@/lib/bookingAnalytics'
 import { useEffect, useRef } from 'react'
 
 export function BookingCalendar({ bookingUrl }: { bookingUrl: string }) {
@@ -14,27 +15,37 @@ export function BookingCalendar({ bookingUrl }: { bookingUrl: string }) {
     embed.searchParams.set('embed_type', 'Inline')
     embed.searchParams.set('hide_gdpr_banner', '1')
 
-    function resize(event: MessageEvent) {
+    const bookings = new Set<string>()
+    function onCalendarMessage(event: MessageEvent) {
       if (
         event.origin !== embed.origin ||
-        event.source !== calendar?.contentWindow ||
-        event.data?.event !== 'calendly.page_height'
+        event.source !== calendar?.contentWindow
       )
         return
 
+      if (event.data?.event === 'calendly.event_scheduled') {
+        const invitee = event.data.payload?.invitee?.uri
+        if (typeof invitee === 'string' && invitee && !bookings.has(invitee)) {
+          bookings.add(invitee)
+          trackBookingEvent('calendly_booking_completed')
+        }
+        return
+      }
+      if (event.data?.event !== 'calendly.page_height') return
       const reported = String(event.data.payload?.height)
       if (!/^\d+(?:\.\d+)?(?:px)?$/.test(reported)) return
       const height = Math.ceil(parseFloat(reported))
       if (height >= 100 && calendar) calendar.style.height = height + 'px'
     }
 
-    window.addEventListener('message', resize)
+    window.addEventListener('message', onCalendarMessage)
     calendar.src = embed.href
-    return () => window.removeEventListener('message', resize)
+    return () => window.removeEventListener('message', onCalendarMessage)
   }, [bookingUrl])
 
   return (
     <iframe
+      id="booking-calendar"
       ref={frame}
       title="Book a 30-minute call with Nathan Smith"
       loading="lazy"

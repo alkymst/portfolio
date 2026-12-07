@@ -3,14 +3,6 @@ import { Header } from './Header'
 
 export const bookingUrl = 'https://calendly.com/alkymst/30min'
 
-export function BookCall() {
-  return (
-    <a className="book" href={bookingUrl}>
-      Talk with Nathan <span aria-hidden="true">↗</span>
-    </a>
-  )
-}
-
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
     <>

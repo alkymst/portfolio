@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { BookCall } from '@/components/Layout'
+import { BookCall } from '@/components/BookCall'
 export const metadata = { title: 'About' }
 
 export default function About() {

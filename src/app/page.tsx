@@ -2,7 +2,8 @@ import Image from 'next/image'
 import { BookingRecommendations } from '@/components/BookingRecommendations'
 import { BookingCalendar } from '@/components/BookingCalendar'
 import Link from 'next/link'
-import { BookCall, bookingUrl } from '@/components/Layout'
+import { BookCall } from '@/components/BookCall'
+import { bookingUrl } from '@/components/Layout'
 
 export default function Home() {
   return (

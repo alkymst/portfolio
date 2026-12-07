@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { BookCall } from '@/components/Layout'
+import { BookCall } from '@/components/BookCall'
 
 export const metadata = { title: 'From DDEV to Fruition’s cloud hosting' }
 

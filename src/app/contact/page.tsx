@@ -1,4 +1,4 @@
-import { BookCall } from '@/components/Layout'
+import { BookCall } from '@/components/BookCall'
 export const metadata = { title: 'Contact' }
 export default function Contact() {
   return (
