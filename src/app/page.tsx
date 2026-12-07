@@ -12,13 +12,15 @@ export default function Home() {
             Nathan Smith <span>/</span> Salida, Colorado
           </p>
           <h1>
-            Hands-on CTO.
+            Fractional CTO.
             <br />
-            <em>Trusted advisor.</em>
+            <em>Hands-on advisor.</em>
           </h1>
           <p className="lede">
-            I help founders and engineering teams decide what to build, what to
-            fix, and where to spend their next dollar.
+            When a launch date is slipping or an agency estimate is hard to
+            judge, I work through it with your engineers. Together we decide
+            what can ship, what needs another look, and where to spend the next
+            dollar.
           </p>
           <div className="actions">
             <BookCall />
