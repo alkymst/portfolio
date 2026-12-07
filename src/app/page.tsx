@@ -2,15 +2,6 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { BookCall, bookingUrl } from '@/components/Layout'
 
-const brands = [
-  ['Capital One', 'capital-one.svg'],
-  ['Snowflake', 'snowflake.svg'],
-  ['Skittles', 'skittles.png'],
-  ['HubSpot', 'hubspot.svg'],
-  ['Six Flags', 'six-flags.svg'],
-  ['Calendly', 'calendly.svg'],
-]
-
 export default function Home() {
   return (
     <div className="frame">
@@ -78,16 +69,16 @@ export default function Home() {
         className="home-about"
         aria-labelledby="about-heading"
       >
-        <div className="about-portrait">
-          <Image
-            src="/photographs/nathan.webp"
-            alt="Nathan Smith smiling and waving"
-            width={540}
-            height={540}
-          />
-        </div>
         <div className="about-story">
           <p className="eyeline">About me</p>
+          <div className="about-portrait">
+            <Image
+              src="/photographs/nathan.webp"
+              alt="Nathan Smith smiling and waving"
+              width={540}
+              height={540}
+            />
+          </div>
           <h2 id="about-heading">How I work with a team.</h2>
           <p>
             At Webstacks, I helped build our product teams subscription. I
@@ -99,22 +90,208 @@ export default function Home() {
             More about me →
           </Link>
           <figure className="agency">
-            <figcaption className="eyeline">
-              Selected work from my agency years
+            <figcaption>
+              <strong>Selected work from my agency years</strong>
             </figcaption>
-            <ul>
-              {brands.map(([name, file]) => (
-                <li key={name}>
-                  <Image
-                    src={'/agency/' + file}
-                    width={130}
-                    height={45}
-                    alt={name}
-                  />
-                </li>
-              ))}
+            <ul className="client-logos">
+              <li>
+                <Image
+                  src="/agency/capital-one.svg"
+                  alt="Capital One"
+                  width={130}
+                  height={45}
+                />
+              </li>
+              <li>
+                <Image
+                  src="/agency/snowflake.svg"
+                  alt="Snowflake via Webstacks"
+                  width="610"
+                  height="139"
+                />
+              </li>
+              <li>
+                <Image
+                  src="/agency/skittles.png"
+                  alt="Skittles"
+                  width={130}
+                  height={45}
+                />
+              </li>
+              <li>
+                <Image
+                  src="/agency/hubspot.svg"
+                  alt="HubSpot via Webstacks"
+                  width="339"
+                  height="96"
+                />
+              </li>
+              <li>
+                <Image
+                  src="/agency/six-flags.svg"
+                  alt="Six Flags"
+                  width={130}
+                  height={45}
+                />
+              </li>
+              <li>
+                <Image
+                  src="/agency/calendly.svg"
+                  alt="Calendly via Webstacks"
+                  width="1581"
+                  height="382"
+                />
+              </li>
             </ul>
             <p>Snowflake, HubSpot, and Calendly via Webstacks.</p>
+            <details className="more-clients">
+              <summary>
+                <span className="client-preview" aria-hidden="true">
+                  <Image
+                    src="/agency/mckinsey.svg"
+                    alt=""
+                    width={130}
+                    height={45}
+                  />
+                  <Image src="/agency/cbs.svg" alt="" width={130} height={45} />
+                  <Image
+                    src="/agency/amtrak.svg"
+                    alt=""
+                    width={130}
+                    height={45}
+                  />
+                </span>
+                <span className="client-reveal-label">More client work</span>
+              </summary>
+              <ul className="client-logos">
+                <li>
+                  <Image
+                    src="/agency/mckinsey.svg"
+                    alt="McKinsey &amp; Company"
+                    width={130}
+                    height={45}
+                  />
+                </li>
+                <li>
+                  <a
+                    href="https://newmedia.com/work/cbs-television/"
+                    aria-label="CBS Television case study at NEWMEDIA"
+                  >
+                    <Image
+                      src="/agency/cbs.svg"
+                      alt="CBS Television"
+                      width={130}
+                      height={45}
+                    />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://newmedia.com/work/amtrak/"
+                    aria-label="Amtrak case study at NEWMEDIA"
+                  >
+                    <Image
+                      src="/agency/amtrak.svg"
+                      alt="Amtrak"
+                      width={130}
+                      height={45}
+                    />
+                  </a>
+                </li>
+                <li>
+                  <Image
+                    src="/agency/servicetitan.svg"
+                    alt="ServiceTitan via Webstacks"
+                    width="141"
+                    height="33"
+                  />
+                </li>
+                <li>
+                  <Image
+                    src="/agency/braze.svg"
+                    alt="Braze via Webstacks"
+                    width="74"
+                    height="35"
+                  />
+                </li>
+                <li>
+                  <Image
+                    src="/agency/redis.svg"
+                    alt="Redis via Webstacks"
+                    width="85"
+                    height="27"
+                  />
+                </li>
+                <li>
+                  <Image
+                    src="/agency/retool.svg"
+                    alt="Retool"
+                    width={130}
+                    height={45}
+                  />
+                </li>
+                <li>
+                  <Image
+                    src="/agency/deepgram.svg"
+                    alt="Deepgram via Webstacks"
+                    width="1430"
+                    height="273"
+                  />
+                </li>
+                <li>
+                  <a
+                    href="https://fruition.net/work/e-470"
+                    aria-label="E-470 case study at Fruition"
+                  >
+                    <Image
+                      src="/agency/e470.webp"
+                      alt="E-470"
+                      width={130}
+                      height={45}
+                    />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://fruition.net/work/native-campervans"
+                    aria-label="Native Campervans case study at Fruition"
+                  >
+                    <Image
+                      src="/agency/native-campervans.png"
+                      alt="Native Campervans"
+                      width={130}
+                      height={45}
+                    />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://fruition.net/work/alta-convenience"
+                    aria-label="Alta Convenience case study at Fruition"
+                  >
+                    <Image
+                      src="/agency/alta-convenience.png"
+                      alt="Alta Convenience"
+                      width={130}
+                      height={45}
+                    />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://fruition.net/work/tru-family-dental"
+                    aria-label="Tru Family Dental case study at Fruition"
+                  >
+                    <Image
+                      src="/agency/tru-family-dental.png"
+                      alt="Tru Family Dental"
+                      width={130}
+                      height={45}
+                    />
+                  </a>
+                </li>
+              </ul>
+            </details>
           </figure>
         </div>
       </section>
